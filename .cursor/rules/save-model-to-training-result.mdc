@@ -1,0 +1,10 @@
+---
+description: Save model to TRAINING RESULT/MODEL SAVE only when user says SAVE MODEL
+alwaysApply: true
+---
+
+# SAVE MODEL: Copy to MODEL SAVE only on request
+
+- **Normal behavior:** Training (Phase 1 or Phase 2) always saves the model and scaler under `data/checkpoints/` only. Do **not** copy to `TRAINING RESULT/MODEL SAVE/` during any training run or cycle.
+- **When the user explicitly says "SAVE MODEL" (or equivalent):** Copy the **current** win-prediction model and scaler from `data/checkpoints/` to `TRAINING RESULT/MODEL SAVE/` with **fixed** filenames `model_latest.pth` and `scaler_latest.pkl` (overwrite). Remove any other `.pth`/`.pkl` in MODEL SAVE so only one model and one scaler exist. Use `model_latest.pth` if it exists, otherwise `model_v0.pth`; scaler from `scaler.pkl`. Call `src.utils.save_model_to_training_result()` to perform the save.
+- Do not save to MODEL SAVE on every training run or cycle; only on explicit user request.

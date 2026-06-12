@@ -1,0 +1,10 @@
+---
+description: Phase 0 is complete and must not be edited
+alwaysApply: true
+---
+
+# Phase 0: No Edits Allowed
+
+- **Phase 0 is done.** Do **not** edit or modify any Phase 0 code.
+- **Do not edit:** `src/phase0_ingest/`, `src/phase0_ingest/phase0_ingest_chineseversion/`, or Phase 0 logic in `main.py`.
+- If changes are needed for Phase 1, Phase 2, or other parts of the project, make them without touching Phase 0.

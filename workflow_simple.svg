@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 320" font-family="Segoe UI, system-ui, sans-serif">
+  <defs>
+    <linearGradient id="phase0" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#1e40af"/>
+      <stop offset="100%" style="stop-color:#2563eb"/>
+    </linearGradient>
+    <linearGradient id="phase1" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#15803d"/>
+      <stop offset="100%" style="stop-color:#22c55e"/>
+    </linearGradient>
+    <linearGradient id="phase2" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#b45309"/>
+      <stop offset="100%" style="stop-color:#f59e0b"/>
+    </linearGradient>
+    <marker id="arrowhead" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#475569"/>
+    </marker>
+  </defs>
+  <!-- Title -->
+  <text x="400" y="32" text-anchor="middle" font-size="22" font-weight="600" fill="#0f172a">NBA Win Prediction  Workflow</text>
+  <text x="400" y="52" text-anchor="middle" font-size="14" fill="#64748b">3 phases " runs every 3 days</text>
+
+  <!-- Phase 0 -->
+  <rect x="30" y="90" width="220" height="100" rx="8" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1"/>
+  <text x="140" y="118" text-anchor="middle" font-size="12" font-weight="600" fill="#64748b">Phase 0  One-time</text>
+  <rect x="50" y="135" width="90" height="42" rx="6" fill="url(#phase0)" stroke="none"/>
+  <text x="95" y="162" text-anchor="middle" font-size="13" font-weight="500" fill="white">Ingest</text>
+  <line x1="150" y1="156" x2="195" y2="156" stroke="#475569" stroke-width="2" marker-end="url(#arrowhead)"/>
+  <rect x="200" y="135" width="90" height="42" rx="6" fill="url(#phase0)" stroke="none"/>
+  <text x="245" y="162" text-anchor="middle" font-size="13" font-weight="500" fill="white">data/raw</text>
+
+  <!-- Phase 1 -->
+  <rect x="290" y="90" width="220" height="100" rx="8" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1"/>
+  <text x="400" y="118" text-anchor="middle" font-size="12" font-weight="600" fill="#64748b">Phase 1  Build model</text>
+  <rect x="310" y="135" width="90" height="42" rx="6" fill="url(#phase1)" stroke="none"/>
+  <text x="355" y="162" text-anchor="middle" font-size="13" font-weight="500" fill="white">Train</text>
+  <line x1="410" y1="156" x2="455" y2="156" stroke="#475569" stroke-width="2" marker-end="url(#arrowhead)"/>
+  <rect x="460" y="135" width="90" height="42" rx="6" fill="url(#phase1)" stroke="none"/>
+  <text x="505" y="162" text-anchor="middle" font-size="13" font-weight="500" fill="white">Predict</text>
+
+  <!-- Phase 2 (cycle) -->
+  <rect x="550" y="90" width="220" height="100" rx="8" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1"/>
+  <text x="660" y="118" text-anchor="middle" font-size="12" font-weight="600" fill="#64748b">Phase 2  Every 3 days</text>
+  <rect x="565" y="135" width="40" height="42" rx="6" fill="url(#phase2)" stroke="none"/>
+  <text x="585" y="162" text-anchor="middle" font-size="11" font-weight="500" fill="white">Eval</text>
+  <line x1="610" y1="156" x2="625" y2="156" stroke="#475569" stroke-width="2" marker-end="url(#arrowhead)"/>
+  <rect x="630" y="135" width="40" height="42" rx="6" fill="url(#phase2)" stroke="none"/>
+  <text x="650" y="162" text-anchor="middle" font-size="11" font-weight="500" fill="white">Retrain</text>
+  <line x1="675" y1="156" x2="690" y2="156" stroke="#475569" stroke-width="2" marker-end="url(#arrowhead)"/>
+  <rect x="695" y="135" width="40" height="42" rx="6" fill="url(#phase2)" stroke="none"/>
+  <text x="715" y="162" text-anchor="middle" font-size="11" font-weight="500" fill="white">Predict</text>
+  <line x1="740" y1="156" x2="755" y2="156" stroke="#475569" stroke-width="2" marker-end="url(#arrowhead)"/>
+  <rect x="760" y="135" width="40" height="42" rx="6" fill="url(#phase2)" stroke="none"/>
+  <text x="780" y="162" text-anchor="middle" font-size="11" font-weight="500" fill="white">Report</text>
+
+  <!-- Arrows between phases -->
+  <line x1="250" y1="140" x2="295" y2="140" stroke="#475569" stroke-width="2" marker-end="url(#arrowhead)"/>
+  <line x1="510" y1="140" x2="555" y2="140" stroke="#475569" stroke-width="2" marker-end="url(#arrowhead)"/>
+
+  <!-- Loop arrow: Report back to Evaluate -->
+  <path d="M 780 156 L 830 156 L 830 265 L 565 265 L 565 177" fill="none" stroke="#64748b" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#arrowhead)"/>
+  <text x="697" y="252" text-anchor="middle" font-size="11" fill="#64748b">repeat</text>
+</svg>

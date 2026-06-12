@@ -1,0 +1,5 @@
+# Dependencies for Phase 0 China version (China-accessible data sources)
+# Install: conda activate CS-ENV && pip install -r requirements-china.txt
+
+pyarrow>=10.0.0  # For reading hoopR parquet files
+requests>=2.28.0  # For fetching URLs (likely already installed)

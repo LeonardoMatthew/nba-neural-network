@@ -1,0 +1,937 @@
+Date,Away_Team,Home_Team,Away_Score,Home_Score,Status,game_date
+2025-10-21,Rockets,Thunder,124,125,Final,2025-10-21
+2025-10-21,Warriors,Lakers,119,109,Final,2025-10-21
+2025-10-22,Cavaliers,Knicks,111,119,Final,2025-10-22
+2025-10-22,Spurs,Mavericks,125,92,Final,2025-10-22
+2025-10-22,Nets,Hornets,117,136,Final,2025-10-22
+2025-10-22,Heat,Magic,121,125,Final,2025-10-22
+2025-10-22,Raptors,Hawks,138,118,Final,2025-10-22
+2025-10-22,76ers,Celtics,117,116,Final,2025-10-22
+2025-10-22,Pistons,Bulls,111,115,Final,2025-10-22
+2025-10-22,Pelicans,Grizzlies,122,128,Final,2025-10-22
+2025-10-22,Wizards,Bucks,120,133,Final,2025-10-22
+2025-10-22,Clippers,Utah Jazz,108,129,Final,2025-10-22
+2025-10-22,Kings,Suns,116,120,Final,2025-10-22
+2025-10-22,Timberwolves,Trail Blazers,118,114,Final,2025-10-22
+2025-10-23,Thunder,Pacers,141,135,Final,2025-10-23
+2025-10-23,Denver Nuggets,Warriors,131,137,Final,2025-10-23
+2025-10-24,Hawks,Magic,111,107,Final,2025-10-24
+2025-10-24,Cavaliers,Nets,131,124,Final,2025-10-24
+2025-10-24,Celtics,Knicks,95,105,Final,2025-10-24
+2025-10-24,Bucks,Raptors,122,116,Final,2025-10-24
+2025-10-24,Pistons,Rockets,115,111,Final,2025-10-24
+2025-10-24,Heat,Grizzlies,146,114,Final,2025-10-24
+2025-10-24,Spurs,Pelicans,120,116,Final,2025-10-24
+2025-10-24,Wizards,Mavericks,117,107,Final,2025-10-24
+2025-10-24,Timberwolves,Lakers,110,128,Final,2025-10-24
+2025-10-24,Warriors,Trail Blazers,119,139,Final,2025-10-24
+2025-10-24,Utah Jazz,Kings,104,105,Final,2025-10-24
+2025-10-24,Suns,Clippers,102,129,Final,2025-10-24
+2025-10-25,Bulls,Magic,110,98,Final,2025-10-25
+2025-10-25,Thunder,Hawks,117,100,Final,2025-10-25
+2025-10-25,Hornets,76ers,121,125,Final,2025-10-25
+2025-10-25,Pacers,Grizzlies,103,128,Final,2025-10-25
+2025-10-25,Suns,Denver Nuggets,111,133,Final,2025-10-25
+2025-10-26,Nets,Spurs,107,118,Final,2025-10-26
+2025-10-26,Celtics,Pistons,113,119,Final,2025-10-26
+2025-10-26,Bucks,Cavaliers,113,118,Final,2025-10-26
+2025-10-26,Knicks,Heat,107,115,Final,2025-10-26
+2025-10-26,Hornets,Wizards,139,113,Final,2025-10-26
+2025-10-26,Pacers,Timberwolves,110,114,Final,2025-10-26
+2025-10-26,Raptors,Mavericks,129,139,Final,2025-10-26
+2025-10-26,Trail Blazers,Clippers,107,114,Final,2025-10-26
+2025-10-26,Lakers,Kings,127,120,Final,2025-10-26
+2025-10-27,Cavaliers,Pistons,116,95,Final,2025-10-27
+2025-10-27,Denver Nuggets,Timberwolves,127,114,Final,2025-10-27
+2025-10-27,Magic,76ers,124,136,Final,2025-10-27
+2025-10-27,Hawks,Bulls,123,128,Final,2025-10-27
+2025-10-27,Nets,Rockets,109,137,Final,2025-10-27
+2025-10-27,Celtics,Pelicans,122,90,Final,2025-10-27
+2025-10-27,Raptors,Spurs,103,121,Final,2025-10-27
+2025-10-27,Thunder,Mavericks,101,94,Final,2025-10-27
+2025-10-27,Suns,Utah Jazz,134,138,Final,2025-10-27
+2025-10-27,Grizzlies,Warriors,118,131,Final,2025-10-27
+2025-10-27,Trail Blazers,Lakers,122,108,Final,2025-10-27
+2025-10-28,76ers,Wizards,139,134,Final,2025-10-28
+2025-10-28,Hornets,Heat,117,144,Final,2025-10-28
+2025-10-28,Knicks,Bucks,111,121,Final,2025-10-28
+2025-10-28,Kings,Thunder,101,107,Final,2025-10-28
+2025-10-28,Clippers,Warriors,79,98,Final,2025-10-28
+2025-10-29,Cavaliers,Celtics,105,125,Final,2025-10-29
+2025-10-29,Magic,Pistons,116,135,Final,2025-10-29
+2025-10-29,Hawks,Nets,117,112,Final,2025-10-29
+2025-10-29,Rockets,Raptors,139,121,Final,2025-10-29
+2025-10-29,Kings,Bulls,113,126,Final,2025-10-29
+2025-10-29,Pacers,Mavericks,105,107,Final,2025-10-29
+2025-10-29,Pelicans,Denver Nuggets,88,122,Final,2025-10-29
+2025-10-29,Trail Blazers,Utah Jazz,136,134,Final,2025-10-29
+2025-10-29,Lakers,Timberwolves,116,115,Final,2025-10-29
+2025-10-29,Grizzlies,Suns,114,113,Final,2025-10-29
+2025-10-30,Magic,Hornets,123,107,Final,2025-10-30
+2025-10-30,Warriors,Bucks,110,120,Final,2025-10-30
+2025-10-30,Wizards,Thunder,108,127,Final,2025-10-30
+2025-10-30,Heat,Spurs,101,107,Final,2025-10-30
+2025-10-31,Hawks,Pacers,128,108,Final,2025-10-31
+2025-10-31,Celtics,76ers,109,108,Final,2025-10-31
+2025-10-31,Raptors,Cavaliers,112,101,Final,2025-10-31
+2025-10-31,Knicks,Bulls,125,135,Final,2025-10-31
+2025-10-31,Lakers,Grizzlies,117,112,Final,2025-10-31
+2025-10-31,Utah Jazz,Suns,96,118,Final,2025-10-31
+2025-10-31,Denver Nuggets,Trail Blazers,107,109,Final,2025-10-31
+2025-10-31,Pelicans,Clippers,124,126,Final,2025-10-31
+2025-11-01,Kings,Bucks,135,133,Final,2025-11-01
+2025-11-01,Timberwolves,Hornets,122,105,Final,2025-11-01
+2025-11-01,Warriors,Pacers,109,114,Final,2025-11-01
+2025-11-01,Magic,Wizards,125,94,Final,2025-11-01
+2025-11-01,Rockets,Celtics,128,101,Final,2025-11-01
+2025-11-01,Mavericks,Pistons,110,122,Final,2025-11-01
+2025-11-02,Pelicans,Thunder,106,137,Final,2025-11-02
+2025-11-02,76ers,Nets,129,105,Final,2025-11-02
+2025-11-02,Utah Jazz,Hornets,103,126,Final,2025-11-02
+2025-11-02,Hawks,Cavaliers,109,117,Final,2025-11-02
+2025-11-02,Grizzlies,Raptors,104,117,Final,2025-11-02
+2025-11-02,Bulls,Knicks,116,128,Final,2025-11-02
+2025-11-02,Spurs,Suns,118,130,Final,2025-11-02
+2025-11-02,Heat,Lakers,120,130,Final,2025-11-02
+2025-11-03,Timberwolves,Nets,125,109,Final,2025-11-03
+2025-11-03,Bucks,Pacers,117,115,Final,2025-11-03
+2025-11-03,Utah Jazz,Celtics,105,103,Final,2025-11-03
+2025-11-03,Wizards,Knicks,102,119,Final,2025-11-03
+2025-11-03,Mavericks,Rockets,102,110,Final,2025-11-03
+2025-11-03,Pistons,Grizzlies,114,106,Final,2025-11-03
+2025-11-03,Kings,Denver Nuggets,124,130,Final,2025-11-03
+2025-11-03,Lakers,Trail Blazers,123,115,Final,2025-11-03
+2025-11-03,Heat,Clippers,120,119,Final,2025-11-03
+2025-11-04,Bucks,Raptors,100,128,Final,2025-11-04
+2025-11-04,Magic,Hawks,112,127,Final,2025-11-04
+2025-11-04,76ers,Bulls,111,113,Final,2025-11-04
+2025-11-04,Hornets,Pelicans,112,116,Final,2025-11-04
+2025-11-04,Suns,Warriors,107,118,Final,2025-11-04
+2025-11-04,Thunder,Clippers,126,107,Final,2025-11-04
+2025-11-05,76ers,Cavaliers,121,132,Final,2025-11-05
+2025-11-05,Utah Jazz,Pistons,103,114,Final,2025-11-05
+2025-11-05,Nets,Pacers,112,103,Final,2025-11-05
+2025-11-05,Wizards,Celtics,107,136,Final,2025-11-05
+2025-11-05,Timberwolves,Knicks,114,137,Final,2025-11-05
+2025-11-05,Rockets,Grizzlies,124,109,Final,2025-11-05
+2025-11-05,Pelicans,Mavericks,101,99,Final,2025-11-05
+2025-11-05,Heat,Denver Nuggets,112,122,Final,2025-11-05
+2025-11-05,Spurs,Lakers,116,118,Final,2025-11-05
+2025-11-05,Thunder,Trail Blazers,119,121,Final,2025-11-05
+2025-11-05,Warriors,Kings,116,121,Final,2025-11-05
+2025-11-06,Clippers,Suns,102,115,Final,2025-11-06
+2025-11-07,Celtics,Magic,110,123,Final,2025-11-07
+2025-11-07,Cavaliers,Wizards,148,115,Final,2025-11-07
+2025-11-07,Raptors,Hawks,109,97,Final,2025-11-07
+2025-11-07,Pistons,Nets,125,107,Final,2025-11-07
+2025-11-07,Rockets,Spurs,110,121,Final,2025-11-07
+2025-11-07,Hornets,Heat,108,126,Final,2025-11-07
+2025-11-07,Mavericks,Grizzlies,104,118,Final,2025-11-07
+2025-11-07,Bulls,Bucks,110,126,Final,2025-11-07
+2025-11-07,Utah Jazz,Timberwolves,97,137,Final,2025-11-07
+2025-11-07,Warriors,Denver Nuggets,104,129,Final,2025-11-07
+2025-11-07,Thunder,Kings,132,101,Final,2025-11-07
+2025-11-08,Mavericks,Wizards,111,105,Final,2025-11-08
+2025-11-08,Raptors,76ers,120,130,Final,2025-11-08
+2025-11-08,Lakers,Hawks,102,122,Final,2025-11-08
+2025-11-08,Bulls,Cavaliers,122,128,Final,2025-11-08
+2025-11-08,Trail Blazers,Heat,131,136,Final,2025-11-08
+2025-11-08,Pelicans,Spurs,119,126,Final,2025-11-08
+2025-11-08,Pacers,Denver Nuggets,100,117,Final,2025-11-08
+2025-11-08,Suns,Clippers,114,103,Final,2025-11-08
+2025-11-09,Rockets,Bucks,122,115,Final,2025-11-09
+2025-11-09,Nets,Knicks,98,134,Final,2025-11-09
+2025-11-09,Celtics,Magic,111,107,Final,2025-11-09
+2025-11-09,Thunder,Grizzlies,114,100,Final,2025-11-09
+2025-11-09,Pistons,76ers,111,108,Final,2025-11-09
+2025-11-09,Pacers,Warriors,83,114,Final,2025-11-09
+2025-11-09,Timberwolves,Kings,144,117,Final,2025-11-09
+2025-11-10,Lakers,Hornets,121,111,Final,2025-11-10
+2025-11-10,Wizards,Pistons,135,137,Final,2025-11-10
+2025-11-10,Trail Blazers,Magic,112,115,Final,2025-11-10
+2025-11-10,Cavaliers,Heat,138,140,Final,2025-11-10
+2025-11-10,Spurs,Bulls,121,117,Final,2025-11-10
+2025-11-10,Bucks,Mavericks,116,114,Final,2025-11-10
+2025-11-10,Pelicans,Suns,98,121,Final,2025-11-10
+2025-11-10,Timberwolves,Utah Jazz,120,113,Final,2025-11-10
+2025-11-10,Hawks,Clippers,105,102,Final,2025-11-10
+2025-11-11,Raptors,Nets,119,109,Final,2025-11-11
+2025-11-11,Grizzlies,Knicks,120,133,Final,2025-11-11
+2025-11-11,Celtics,76ers,100,102,Final,2025-11-11
+2025-11-11,Warriors,Thunder,102,126,Final,2025-11-11
+2025-11-11,Pacers,Utah Jazz,128,152,Final,2025-11-11
+2025-11-11,Denver Nuggets,Kings,122,108,Final,2025-11-11
+2025-11-12,Bucks,Hornets,100,111,Final,2025-11-12
+2025-11-12,Bulls,Pistons,113,124,Final,2025-11-12
+2025-11-12,Magic,Knicks,124,107,Final,2025-11-12
+2025-11-12,Grizzlies,Celtics,95,131,Final,2025-11-12
+2025-11-12,Cavaliers,Heat,130,116,Final,2025-11-12
+2025-11-12,Wizards,Rockets,112,135,Final,2025-11-12
+2025-11-12,Trail Blazers,Pelicans,125,117,Final,2025-11-12
+2025-11-12,Warriors,Spurs,125,120,Final,2025-11-12
+2025-11-12,Suns,Mavericks,123,114,Final,2025-11-12
+2025-11-12,Lakers,Thunder,92,121,Final,2025-11-12
+2025-11-12,Hawks,Kings,133,100,Final,2025-11-12
+2025-11-12,Denver Nuggets,Clippers,130,116,Final,2025-11-12
+2025-11-13,Raptors,Cavaliers,126,113,Final,2025-11-13
+2025-11-13,Pacers,Suns,98,133,Final,2025-11-13
+2025-11-13,Hawks,Utah Jazz,132,122,Final,2025-11-13
+2025-11-14,Heat,Knicks,132,140,Final,2025-11-14
+2025-11-14,Nets,Magic,98,105,Final,2025-11-14
+2025-11-14,76ers,Pistons,105,114,Final,2025-11-14
+2025-11-14,Trail Blazers,Rockets,116,140,Final,2025-11-14
+2025-11-14,Hornets,Bucks,134,147,Final,2025-11-14
+2025-11-14,Kings,Timberwolves,110,124,Final,2025-11-14
+2025-11-14,Lakers,Pelicans,118,104,Final,2025-11-14
+2025-11-14,Clippers,Mavericks,133,127,Final,2025-11-14
+2025-11-14,Warriors,Spurs,109,108,Final,2025-11-14
+2025-11-15,Grizzlies,Cavaliers,100,108,Final,2025-11-15
+2025-11-15,Thunder,Hornets,109,96,Final,2025-11-15
+2025-11-15,Raptors,Pacers,129,111,Final,2025-11-15
+2025-11-15,Lakers,Bucks,119,95,Final,2025-11-15
+2025-11-15,Denver Nuggets,Timberwolves,123,112,Final,2025-11-15
+2025-11-16,Clippers,Celtics,118,121,Final,2025-11-16
+2025-11-16,Kings,Spurs,110,123,Final,2025-11-16
+2025-11-16,Nets,Wizards,129,106,Final,2025-11-16
+2025-11-16,Magic,Rockets,113,117,Final,2025-11-16
+2025-11-16,Warriors,Pelicans,124,106,Final,2025-11-16
+2025-11-16,Trail Blazers,Mavericks,133,138,Final,2025-11-16
+2025-11-16,Hawks,Suns,124,122,Final,2025-11-16
+2025-11-16,Bulls,Utah Jazz,147,150,Final,2025-11-16
+2025-11-17,Bucks,Cavaliers,106,118,Final,2025-11-17
+2025-11-17,Pacers,Pistons,112,127,Final,2025-11-17
+2025-11-17,Clippers,76ers,108,110,Final,2025-11-17
+2025-11-17,Knicks,Heat,113,115,Final,2025-11-17
+2025-11-17,Hornets,Raptors,108,110,Final,2025-11-17
+2025-11-17,Mavericks,Timberwolves,96,120,Final,2025-11-17
+2025-11-17,Thunder,Pelicans,126,109,Final,2025-11-17
+2025-11-17,Bulls,Denver Nuggets,130,127,Final,2025-11-17
+2025-11-18,Warriors,Magic,113,121,Final,2025-11-18
+2025-11-18,Celtics,Nets,113,99,Final,2025-11-18
+2025-11-18,Pistons,Hawks,120,112,Final,2025-11-18
+2025-11-18,Grizzlies,Spurs,101,111,Final,2025-11-18
+2025-11-18,Utah Jazz,Lakers,126,140,Final,2025-11-18
+2025-11-18,Suns,Trail Blazers,127,110,Final,2025-11-18
+2025-11-19,Rockets,Cavaliers,114,104,Final,2025-11-19
+2025-11-19,Hornets,Pacers,118,127,Final,2025-11-19
+2025-11-19,Warriors,Heat,96,110,Final,2025-11-19
+2025-11-19,Raptors,76ers,121,112,Final,2025-11-19
+2025-11-19,Wizards,Timberwolves,109,120,Final,2025-11-19
+2025-11-19,Denver Nuggets,Pelicans,125,118,Final,2025-11-19
+2025-11-19,Kings,Thunder,99,113,Final,2025-11-19
+2025-11-19,Knicks,Mavericks,113,111,Final,2025-11-19
+2025-11-19,Bulls,Trail Blazers,122,121,Final,2025-11-19
+2025-11-20,Clippers,Magic,101,129,Final,2025-11-20
+2025-11-20,Kings,Grizzlies,96,137,Final,2025-11-20
+2025-11-20,76ers,Bucks,123,114,Final,2025-11-20
+2025-11-20,Hawks,Spurs,126,135,Final,2025-11-20
+2025-11-21,Pacers,Cavaliers,109,120,Final,2025-11-21
+2025-11-21,Nets,Celtics,113,105,Final,2025-11-21
+2025-11-21,Wizards,Raptors,110,140,Final,2025-11-21
+2025-11-21,Heat,Bulls,143,107,Final,2025-11-21
+2025-11-21,Pelicans,Mavericks,115,118,Final,2025-11-21
+2025-11-21,Timberwolves,Suns,113,114,Final,2025-11-21
+2025-11-21,Denver Nuggets,Rockets,112,109,Final,2025-11-21
+2025-11-21,Thunder,Utah Jazz,144,112,Final,2025-11-21
+2025-11-21,Trail Blazers,Warriors,127,123,Final,2025-11-21
+2025-11-22,Clippers,Hornets,131,116,Final,2025-11-22
+2025-11-22,Knicks,Magic,121,133,Final,2025-11-22
+2025-11-22,Hawks,Pelicans,115,98,Final,2025-11-22
+2025-11-22,Wizards,Bulls,120,121,Final,2025-11-22
+2025-11-22,Pistons,Bucks,129,116,Final,2025-11-22
+2025-11-22,Grizzlies,Mavericks,102,96,Final,2025-11-22
+2025-11-22,Kings,Denver Nuggets,128,123,Final,2025-11-22
+2025-11-23,Heat,76ers,127,117,Final,2025-11-23
+2025-11-23,Hornets,Hawks,110,113,Final,2025-11-23
+2025-11-23,Magic,Celtics,129,138,Final,2025-11-23
+2025-11-23,Clippers,Cavaliers,105,120,Final,2025-11-23
+2025-11-23,Nets,Raptors,109,119,Final,2025-11-23
+2025-11-23,Trail Blazers,Thunder,95,122,Final,2025-11-23
+2025-11-23,Spurs,Suns,102,111,Final,2025-11-23
+2025-11-23,Lakers,Utah Jazz,108,106,Final,2025-11-23
+2025-11-24,Pistons,Pacers,122,117,Final,2025-11-24
+2025-11-24,Cavaliers,Raptors,99,110,Final,2025-11-24
+2025-11-24,Knicks,Nets,113,100,Final,2025-11-24
+2025-11-24,Mavericks,Heat,102,106,Final,2025-11-24
+2025-11-24,Denver Nuggets,Grizzlies,125,115,Final,2025-11-24
+2025-11-24,Trail Blazers,Bucks,115,103,Final,2025-11-24
+2025-11-24,Bulls,Pelicans,130,143,Final,2025-11-24
+2025-11-24,Rockets,Suns,114,92,Final,2025-11-24
+2025-11-24,Utah Jazz,Warriors,117,134,Final,2025-11-24
+2025-11-24,Timberwolves,Kings,112,117,Final,2025-11-24
+2025-11-25,Hawks,Wizards,113,132,Final,2025-11-25
+2025-11-25,Magic,76ers,144,103,Final,2025-11-25
+2025-11-25,Clippers,Lakers,118,135,Final,2025-11-25
+2025-11-26,Pistons,Celtics,114,117,Final,2025-11-26
+2025-11-26,Knicks,Hornets,129,101,Final,2025-11-26
+2025-11-26,Bucks,Heat,103,106,Final,2025-11-26
+2025-11-26,Pacers,Raptors,95,97,Final,2025-11-26
+2025-11-26,Timberwolves,Thunder,105,113,Final,2025-11-26
+2025-11-26,Grizzlies,Pelicans,133,128,Final,2025-11-26
+2025-11-26,Rockets,Warriors,104,100,Final,2025-11-26
+2025-11-26,Spurs,Trail Blazers,115,102,Final,2025-11-26
+2025-11-26,Suns,Kings,112,100,Final,2025-11-26
+2025-11-28,Cavaliers,Hawks,123,130,Final,2025-11-28
+2025-11-28,76ers,Nets,115,103,Final,2025-11-28
+2025-11-28,Bulls,Hornets,116,123,Final,2025-11-28
+2025-11-28,Magic,Pistons,112,109,Final,2025-11-28
+2025-11-28,Wizards,Pacers,86,119,Final,2025-11-28
+2025-11-28,Bucks,Knicks,109,118,Final,2025-11-28
+2025-11-28,Suns,Thunder,119,123,Final,2025-11-28
+2025-11-28,Spurs,Denver Nuggets,139,136,Final,2025-11-28
+2025-11-28,Kings,Utah Jazz,119,128,Final,2025-11-28
+2025-11-28,Mavericks,Lakers,119,129,Final,2025-11-28
+2025-11-28,Grizzlies,Clippers,112,107,Final,2025-11-28
+2025-11-29,Celtics,Timberwolves,115,119,Final,2025-11-29
+2025-11-29,Raptors,Hornets,111,118,Final,2025-11-29
+2025-11-29,Bulls,Pacers,101,103,Final,2025-11-29
+2025-11-29,Pistons,Heat,138,135,Final,2025-11-29
+2025-11-29,Nets,Bucks,99,116,Final,2025-11-29
+2025-11-29,Pelicans,Warriors,96,104,Final,2025-11-29
+2025-11-29,Denver Nuggets,Suns,130,112,Final,2025-11-29
+2025-11-29,Mavericks,Clippers,114,110,Final,2025-11-29
+2025-11-30,Rockets,Utah Jazz,129,101,Final,2025-11-30
+2025-11-30,Celtics,Cavaliers,117,115,Final,2025-11-30
+2025-11-30,Raptors,Knicks,94,116,Final,2025-11-30
+2025-11-30,Hawks,76ers,142,134,Final,2025-11-30
+2025-11-30,Thunder,Trail Blazers,123,115,Final,2025-11-30
+2025-11-30,Spurs,Timberwolves,112,125,Final,2025-11-30
+2025-11-30,Grizzlies,Kings,115,107,Final,2025-11-30
+2025-11-30,Pelicans,Lakers,121,133,Final,2025-11-30
+2025-12-01,Hawks,Pistons,98,99,Final,2025-12-01
+2025-12-01,Cavaliers,Pacers,135,119,Final,2025-12-01
+2025-12-01,Bucks,Wizards,126,129,Final,2025-12-01
+2025-12-01,Hornets,Nets,103,116,Final,2025-12-01
+2025-12-01,Clippers,Heat,123,140,Final,2025-12-01
+2025-12-01,Bulls,Magic,120,125,Final,2025-12-01
+2025-12-01,Mavericks,Denver Nuggets,131,121,Final,2025-12-01
+2025-12-01,Rockets,Utah Jazz,125,133,Final,2025-12-01
+2025-12-01,Suns,Lakers,125,108,Final,2025-12-01
+2025-12-02,Wizards,76ers,102,121,Final,2025-12-02
+2025-12-02,Trail Blazers,Raptors,118,121,Final,2025-12-02
+2025-12-02,Knicks,Celtics,117,123,Final,2025-12-02
+2025-12-02,Timberwolves,Pelicans,149,142,Final,2025-12-02
+2025-12-02,Grizzlies,Spurs,119,126,Final,2025-12-02
+2025-12-02,Thunder,Warriors,124,112,Final,2025-12-02
+2025-12-03,Trail Blazers,Cavaliers,122,110,Final,2025-12-03
+2025-12-03,Denver Nuggets,Pacers,135,120,Final,2025-12-03
+2025-12-03,Spurs,Magic,114,112,Final,2025-12-03
+2025-12-03,Clippers,Hawks,115,92,Final,2025-12-03
+2025-12-03,Hornets,Knicks,104,119,Final,2025-12-03
+2025-12-03,Nets,Bulls,113,103,Final,2025-12-03
+2025-12-03,Kings,Rockets,95,121,Final,2025-12-03
+2025-12-03,Pistons,Bucks,109,113,Final,2025-12-03
+2025-12-03,Heat,Mavericks,108,118,Final,2025-12-03
+2025-12-04,Warriors,76ers,98,99,Final,2025-12-04
+2025-12-04,Celtics,Wizards,146,101,Final,2025-12-04
+2025-12-04,Utah Jazz,Nets,123,110,Final,2025-12-04
+2025-12-04,Lakers,Raptors,123,120,Final,2025-12-04
+2025-12-04,Timberwolves,Pelicans,125,116,Final,2025-12-04
+2025-12-05,Lakers,Celtics,105,126,Final,2025-12-05
+2025-12-05,Heat,Magic,105,106,Final,2025-12-05
+2025-12-05,Denver Nuggets,Hawks,134,133,Final,2025-12-05
+2025-12-05,Spurs,Cavaliers,117,130,Final,2025-12-05
+2025-12-05,Trail Blazers,Pistons,116,122,Final,2025-12-05
+2025-12-05,Utah Jazz,Knicks,112,146,Final,2025-12-05
+2025-12-05,Hornets,Raptors,111,86,Final,2025-12-05
+2025-12-05,Pacers,Bulls,120,105,Final,2025-12-05
+2025-12-05,Suns,Rockets,98,117,Final,2025-12-05
+2025-12-05,Clippers,Grizzlies,98,107,Final,2025-12-05
+2025-12-05,76ers,Bucks,116,101,Final,2025-12-05
+2025-12-05,Mavericks,Thunder,111,132,Final,2025-12-05
+2025-12-06,Pelicans,Nets,101,119,Final,2025-12-06
+2025-12-06,Hawks,Wizards,131,116,Final,2025-12-06
+2025-12-06,Warriors,Cavaliers,99,94,Final,2025-12-06
+2025-12-06,Bucks,Pistons,112,124,Final,2025-12-06
+2025-12-06,Kings,Heat,127,111,Final,2025-12-06
+2025-12-06,Clippers,Timberwolves,106,109,Final,2025-12-06
+2025-12-06,Rockets,Mavericks,109,122,Final,2025-12-06
+2025-12-07,Magic,Knicks,100,106,Final,2025-12-07
+2025-12-07,Celtics,Raptors,121,113,Final,2025-12-07
+2025-12-07,Denver Nuggets,Hornets,115,106,Final,2025-12-07
+2025-12-07,Trail Blazers,Grizzlies,96,119,Final,2025-12-07
+2025-12-07,Warriors,Bulls,123,91,Final,2025-12-07
+2025-12-07,Lakers,76ers,112,108,Final,2025-12-07
+2025-12-07,Thunder,Utah Jazz,131,101,Final,2025-12-07
+2025-12-08,Kings,Pacers,105,116,Final,2025-12-08
+2025-12-08,Suns,Timberwolves,108,105,Final,2025-12-08
+2025-12-08,Spurs,Pelicans,135,132,Final,2025-12-08
+2025-12-09,Heat,Magic,108,117,Final,2025-12-09
+2025-12-09,Knicks,Raptors,117,101,Final,2025-12-09
+2025-12-10,Suns,Thunder,89,138,Final,2025-12-10
+2025-12-10,Spurs,Lakers,132,119,Final,2025-12-10
+2025-12-11,Clippers,Rockets,113,115,Final,2025-12-11
+2025-12-11,Celtics,Bucks,101,116,Final,2025-12-11
+2025-12-11,Trail Blazers,Pelicans,120,143,Final,2025-12-11
+2025-12-11,Denver Nuggets,Kings,136,105,Final,2025-12-11
+2025-12-12,Bulls,Hornets,129,126,Final,2025-12-12
+2025-12-12,Hawks,Pistons,115,142,Final,2025-12-12
+2025-12-12,Pacers,76ers,105,115,Final,2025-12-12
+2025-12-12,Cavaliers,Wizards,130,126,Final,2025-12-12
+2025-12-12,Utah Jazz,Grizzlies,130,126,Final,2025-12-12
+2025-12-12,Nets,Mavericks,111,119,Final,2025-12-12
+2025-12-12,Timberwolves,Warriors,127,120,Final,2025-12-12
+2025-12-13,Knicks,Magic,132,120,Final,2025-12-13
+2025-12-13,Spurs,Thunder,111,109,Final,2025-12-13
+2025-12-14,Wizards,Pacers,108,89,Final,2025-12-14
+2025-12-14,76ers,Hawks,117,120,Final,2025-12-14
+2025-12-14,Hornets,Cavaliers,119,111,Final,2025-12-14
+2025-12-14,Bucks,Nets,82,127,Final,2025-12-14
+2025-12-14,Kings,Timberwolves,103,117,Final,2025-12-14
+2025-12-14,Warriors,Trail Blazers,131,136,Final,2025-12-14
+2025-12-14,Pelicans,Bulls,114,104,Final,2025-12-14
+2025-12-14,Lakers,Suns,116,114,Final,2025-12-14
+2025-12-15,Pistons,Celtics,112,105,Final,2025-12-15
+2025-12-15,Mavericks,Utah Jazz,133,140,Final,2025-12-15
+2025-12-15,Rockets,Denver Nuggets,125,128,Final,2025-12-15
+2025-12-15,Grizzlies,Clippers,121,103,Final,2025-12-15
+2025-12-15,Raptors,Heat,106,96,Final,2025-12-15
+2025-12-16,Spurs,Knicks,113,124,Final,2025-12-16
+2025-12-17,Cavaliers,Bulls,111,127,Final,2025-12-17
+2025-12-17,Grizzlies,Timberwolves,116,110,Final,2025-12-17
+2025-12-18,Clippers,Thunder,101,122,Final,2025-12-18
+2025-12-18,Wizards,Spurs,94,119,Final,2025-12-18
+2025-12-18,Hawks,Hornets,126,133,Final,2025-12-18
+2025-12-18,Knicks,Pacers,114,113,Final,2025-12-18
+2025-12-18,Heat,Nets,106,95,Final,2025-12-18
+2025-12-18,Raptors,Bucks,111,105,Final,2025-12-18
+2025-12-18,Rockets,Pelicans,128,133,Final,2025-12-18
+2025-12-18,Pistons,Mavericks,114,116,Final,2025-12-18
+2025-12-18,Magic,Denver Nuggets,115,126,Final,2025-12-18
+2025-12-18,Warriors,Suns,98,99,Final,2025-12-18
+2025-12-18,Lakers,Utah Jazz,143,135,Final,2025-12-18
+2025-12-18,Kings,Trail Blazers,133,134,Final,2025-12-18
+2025-12-19,Heat,Celtics,116,129,Final,2025-12-19
+2025-12-19,76ers,Knicks,116,107,Final,2025-12-19
+2025-12-19,Spurs,Hawks,126,98,Final,2025-12-19
+2025-12-19,Bulls,Cavaliers,136,125,Final,2025-12-19
+2025-12-19,Thunder,Timberwolves,107,112,Final,2025-12-19
+2025-12-20,Rockets,Denver Nuggets,115,101,Final,2025-12-20
+2025-12-20,Mavericks,76ers,114,121,Final,2025-12-20
+2025-12-20,Celtics,Raptors,112,96,Final,2025-12-20
+2025-12-20,Pacers,Pelicans,109,128,Final,2025-12-20
+2025-12-20,Hornets,Pistons,86,112,Final,2025-12-20
+2025-12-20,Wizards,Grizzlies,130,122,Final,2025-12-20
+2025-12-20,Suns,Warriors,116,119,Final,2025-12-20
+2025-12-20,Magic,Utah Jazz,128,127,Final,2025-12-20
+2025-12-20,Trail Blazers,Kings,98,93,Final,2025-12-20
+2025-12-20,Lakers,Clippers,88,103,Final,2025-12-20
+2025-12-21,Bulls,Hawks,152,150,Final,2025-12-21
+2025-12-21,Raptors,Nets,81,96,Final,2025-12-21
+2025-12-21,Heat,Knicks,125,132,Final,2025-12-21
+2025-12-21,Spurs,Wizards,124,113,Final,2025-12-21
+2025-12-21,Bucks,Timberwolves,100,103,Final,2025-12-21
+2025-12-21,Rockets,Kings,124,125,Final,2025-12-21
+2025-12-22,Hornets,Cavaliers,132,139,Final,2025-12-22
+2025-12-22,Pacers,Celtics,95,103,Final,2025-12-22
+2025-12-22,Mavericks,Pelicans,113,119,Final,2025-12-22
+2025-12-22,Utah Jazz,Denver Nuggets,112,135,Final,2025-12-22
+2025-12-22,Grizzlies,Thunder,103,119,Final,2025-12-22
+2025-12-22,Magic,Warriors,97,120,Final,2025-12-22
+2025-12-22,Pistons,Trail Blazers,110,102,Final,2025-12-22
+2025-12-23,Wizards,Hornets,109,126,Final,2025-12-23
+2025-12-23,Nets,76ers,114,106,Final,2025-12-23
+2025-12-23,Bulls,Hawks,126,123,Final,2025-12-23
+2025-12-23,Pelicans,Cavaliers,118,141,Final,2025-12-23
+2025-12-23,Bucks,Pacers,111,94,Final,2025-12-23
+2025-12-23,Raptors,Heat,112,91,Final,2025-12-23
+2025-12-23,Denver Nuggets,Mavericks,130,131,Final,2025-12-23
+2025-12-23,Knicks,Timberwolves,104,115,Final,2025-12-23
+2025-12-23,Thunder,Spurs,110,130,Final,2025-12-23
+2025-12-23,Lakers,Suns,108,132,Final,2025-12-23
+2025-12-23,Grizzlies,Utah Jazz,137,128,Final,2025-12-23
+2025-12-23,Magic,Trail Blazers,110,106,Final,2025-12-23
+2025-12-23,Pistons,Kings,136,127,Final,2025-12-23
+2025-12-23,Rockets,Clippers,108,128,Final,2025-12-23
+2025-12-25,Cavaliers,Knicks,124,126,Final,2025-12-25
+2025-12-25,Spurs,Thunder,117,102,Final,2025-12-25
+2025-12-25,Mavericks,Warriors,116,126,Final,2025-12-25
+2025-12-25,Rockets,Lakers,119,96,Final,2025-12-25
+2025-12-25,Timberwolves,Denver Nuggets,138,142,Final,2025-12-25
+2025-12-26,Heat,Hawks,126,111,Final,2025-12-26
+2025-12-26,Hornets,Magic,120,105,Final,2025-12-26
+2025-12-26,Raptors,Wizards,117,138,Final,2025-12-26
+2025-12-26,Celtics,Pacers,140,122,Final,2025-12-26
+2025-12-26,76ers,Bulls,102,109,Final,2025-12-26
+2025-12-26,Bucks,Grizzlies,104,125,Final,2025-12-26
+2025-12-26,Suns,Pelicans,115,108,Final,2025-12-26
+2025-12-26,Pistons,Utah Jazz,129,131,Final,2025-12-26
+2025-12-26,Clippers,Trail Blazers,119,103,Final,2025-12-26
+2025-12-27,Mavericks,Kings,107,113,Final,2025-12-27
+2025-12-27,Denver Nuggets,Magic,126,127,Final,2025-12-27
+2025-12-27,Suns,Pelicans,123,114,Final,2025-12-27
+2025-12-27,Knicks,Hawks,128,125,Final,2025-12-27
+2025-12-27,Pacers,Heat,116,142,Final,2025-12-27
+2025-12-27,Bucks,Bulls,112,103,Final,2025-12-27
+2025-12-27,Cavaliers,Rockets,100,117,Final,2025-12-27
+2025-12-27,Nets,Timberwolves,123,107,Final,2025-12-27
+2025-12-27,Utah Jazz,Spurs,127,114,Final,2025-12-27
+2025-12-28,Warriors,Raptors,127,141,Final,2025-12-28
+2025-12-28,76ers,Thunder,104,129,Final,2025-12-28
+2025-12-28,Grizzlies,Wizards,112,116,Final,2025-12-28
+2025-12-28,Celtics,Trail Blazers,108,114,Final,2025-12-28
+2025-12-28,Pistons,Clippers,99,112,Final,2025-12-28
+2025-12-28,Kings,Lakers,101,125,Final,2025-12-28
+2025-12-29,Bucks,Hornets,123,113,Final,2025-12-29
+2025-12-29,Suns,Wizards,115,101,Final,2025-12-29
+2025-12-29,Warriors,Nets,120,107,Final,2025-12-29
+2025-12-29,Denver Nuggets,Heat,123,147,Final,2025-12-29
+2025-12-29,Magic,Raptors,106,107,Final,2025-12-29
+2025-12-29,Timberwolves,Bulls,136,101,Final,2025-12-29
+2025-12-29,Pacers,Rockets,119,126,Final,2025-12-29
+2025-12-29,Knicks,Pelicans,130,125,Final,2025-12-29
+2025-12-29,Hawks,Thunder,129,140,Final,2025-12-29
+2025-12-29,Cavaliers,Spurs,113,101,Final,2025-12-29
+2025-12-29,Mavericks,Trail Blazers,122,125,Final,2025-12-29
+2025-12-30,76ers,Grizzlies,139,136,Final,2025-12-30
+2025-12-30,Celtics,Utah Jazz,129,119,Final,2025-12-30
+2025-12-30,Pistons,Lakers,128,106,Final,2025-12-30
+2025-12-30,Kings,Clippers,90,131,Final,2025-12-30
+2025-12-31,Warriors,Hornets,132,125,Final,2025-12-31
+2025-12-31,Timberwolves,Hawks,102,126,Final,2025-12-31
+2025-12-31,Magic,Pacers,112,110,Final,2025-12-31
+2025-12-31,Suns,Cavaliers,113,129,Final,2025-12-31
+2025-12-31,Pelicans,Bulls,118,134,Final,2025-12-31
+2025-12-31,Knicks,Spurs,132,134,Final,2025-12-31
+2025-12-31,Denver Nuggets,Raptors,106,103,Final,2025-12-31
+2025-12-31,Wizards,Bucks,114,113,Final,2025-12-31
+2025-12-31,Trail Blazers,Thunder,95,124,Final,2025-12-31
+2026-01-01,Rockets,Nets,120,96,Final,2026-01-01
+2026-01-01,Heat,Pistons,118,112,Final,2026-01-01
+2026-01-01,76ers,Mavericks,123,108,Final,2026-01-01
+2026-01-01,Celtics,Kings,120,106,Final,2026-01-01
+2026-01-01,Utah Jazz,Clippers,101,118,Final,2026-01-01
+2026-01-02,Spurs,Pacers,123,113,Final,2026-01-02
+2026-01-02,Nets,Wizards,99,119,Final,2026-01-02
+2026-01-02,Denver Nuggets,Cavaliers,108,113,Final,2026-01-02
+2026-01-02,Hawks,Knicks,111,99,Final,2026-01-02
+2026-01-02,Magic,Bulls,114,121,Final,2026-01-02
+2026-01-02,Hornets,Bucks,121,122,Final,2026-01-02
+2026-01-02,Trail Blazers,Pelicans,122,109,Final,2026-01-02
+2026-01-02,Kings,Suns,102,129,Final,2026-01-02
+2026-01-02,Thunder,Warriors,131,94,Final,2026-01-02
+2026-01-02,Grizzlies,Lakers,121,128,Final,2026-01-02
+2026-01-03,Timberwolves,Heat,125,115,Final,2026-01-03
+2026-01-03,76ers,Knicks,130,119,Final,2026-01-03
+2026-01-03,Hawks,Raptors,117,134,Final,2026-01-03
+2026-01-03,Hornets,Bulls,112,99,Final,2026-01-03
+2026-01-03,Trail Blazers,Spurs,115,110,Final,2026-01-03
+2026-01-03,Rockets,Mavericks,104,110,Final,2026-01-03
+2026-01-03,Utah Jazz,Warriors,114,123,Final,2026-01-03
+2026-01-03,Celtics,Clippers,146,115,Final,2026-01-03
+2026-01-04,Pistons,Cavaliers,114,110,Final,2026-01-04
+2026-01-04,Pacers,Magic,127,135,Final,2026-01-04
+2026-01-04,Denver Nuggets,Nets,115,127,Final,2026-01-04
+2026-01-04,Pelicans,Heat,106,125,Final,2026-01-04
+2026-01-04,Timberwolves,Wizards,141,115,Final,2026-01-04
+2026-01-04,Thunder,Suns,105,108,Final,2026-01-04
+2026-01-04,Bucks,Kings,115,98,Final,2026-01-04
+2026-01-04,Grizzlies,Lakers,114,120,Final,2026-01-04
+2026-01-05,Knicks,Pistons,90,121,Final,2026-01-05
+2026-01-05,Bulls,Celtics,101,115,Final,2026-01-05
+2026-01-05,Hawks,Raptors,100,118,Final,2026-01-05
+2026-01-05,Suns,Rockets,97,100,Final,2026-01-05
+2026-01-05,Hornets,Thunder,124,97,Final,2026-01-05
+2026-01-05,Denver Nuggets,76ers,125,124,Final,2026-01-05
+2026-01-05,Warriors,Clippers,102,103,Final,2026-01-05
+2026-01-05,Utah Jazz,Trail Blazers,117,137,Final,2026-01-05
+2026-01-06,Cavaliers,Pacers,120,116,Final,2026-01-06
+2026-01-06,Magic,Wizards,112,120,Final,2026-01-06
+2026-01-06,Spurs,Grizzlies,105,106,Final,2026-01-06
+2026-01-06,Heat,Timberwolves,94,122,Final,2026-01-06
+2026-01-06,Lakers,Pelicans,111,103,Final,2026-01-06
+2026-01-06,Mavericks,Kings,100,98,Final,2026-01-06
+2026-01-07,Raptors,Hornets,97,96,Final,2026-01-07
+2026-01-07,Bulls,Pistons,93,108,Final,2026-01-07
+2026-01-07,Wizards,76ers,110,131,Final,2026-01-07
+2026-01-07,Pelicans,Hawks,100,117,Final,2026-01-07
+2026-01-07,Denver Nuggets,Celtics,114,110,Final,2026-01-07
+2026-01-07,Magic,Nets,104,103,Final,2026-01-07
+2026-01-07,Clippers,Knicks,111,123,Final,2026-01-07
+2026-01-07,Lakers,Spurs,91,107,Final,2026-01-07
+2026-01-07,Suns,Grizzlies,117,98,Final,2026-01-07
+2026-01-07,Utah Jazz,Thunder,125,129,Final,2026-01-07
+2026-01-07,Bucks,Warriors,113,120,Final,2026-01-07
+2026-01-07,Rockets,Trail Blazers,102,103,Final,2026-01-07
+2026-01-08,Pacers,Hornets,114,112,Final,2026-01-08
+2026-01-08,Cavaliers,Timberwolves,122,131,Final,2026-01-08
+2026-01-08,Mavericks,Utah Jazz,114,116,Final,2026-01-08
+2026-01-09,Raptors,Celtics,117,125,Final,2026-01-09
+2026-01-09,76ers,Magic,103,91,Final,2026-01-09
+2026-01-09,Pelicans,Wizards,128,107,Final,2026-01-09
+2026-01-09,Clippers,Nets,121,105,Final,2026-01-09
+2026-01-09,Thunder,Grizzlies,117,116,Final,2026-01-09
+2026-01-09,Hawks,Denver Nuggets,110,87,Final,2026-01-09
+2026-01-09,Knicks,Suns,107,112,Final,2026-01-09
+2026-01-09,Kings,Warriors,103,137,Final,2026-01-09
+2026-01-09,Rockets,Trail Blazers,105,111,Final,2026-01-09
+2026-01-09,Bucks,Lakers,105,101,Final,2026-01-09
+2026-01-10,Timberwolves,Cavaliers,134,146,Final,2026-01-10
+2026-01-10,Heat,Pacers,99,123,Final,2026-01-10
+2026-01-10,Clippers,Pistons,98,92,Final,2026-01-10
+2026-01-10,Spurs,Celtics,100,95,Final,2026-01-10
+2026-01-10,Mavericks,Bulls,107,125,Final,2026-01-10
+2026-01-10,Hornets,Utah Jazz,150,95,Final,2026-01-10
+2026-01-11,Pelicans,Magic,118,128,Final,2026-01-11
+2026-01-11,Nets,Grizzlies,98,103,Final,2026-01-11
+2026-01-11,76ers,Raptors,115,116,Final,2026-01-11
+2026-01-11,Knicks,Trail Blazers,123,114,Final,2026-01-11
+2026-01-11,Spurs,Timberwolves,103,104,Final,2026-01-11
+2026-01-11,Heat,Thunder,112,124,Final,2026-01-11
+2026-01-11,Bucks,Denver Nuggets,104,108,Final,2026-01-11
+2026-01-11,Wizards,Suns,93,112,Final,2026-01-11
+2026-01-11,Hawks,Warriors,124,111,Final,2026-01-11
+2026-01-11,Rockets,Kings,98,111,Final,2026-01-11
+2026-01-12,Utah Jazz,Cavaliers,123,112,Final,2026-01-12
+2026-01-12,Celtics,Pacers,96,98,Final,2026-01-12
+2026-01-12,76ers,Raptors,115,102,Final,2026-01-12
+2026-01-12,Nets,Mavericks,105,113,Final,2026-01-12
+2026-01-12,Lakers,Kings,112,124,Final,2026-01-12
+2026-01-12,Hornets,Clippers,109,117,Final,2026-01-12
+2026-01-13,Suns,Heat,121,127,Final,2026-01-13
+2026-01-13,Bulls,Rockets,113,119,Final,2026-01-13
+2026-01-13,Timberwolves,Bucks,139,106,Final,2026-01-13
+2026-01-13,Denver Nuggets,Pelicans,122,116,Final,2026-01-13
+2026-01-13,Spurs,Thunder,98,119,Final,2026-01-13
+2026-01-13,Hawks,Lakers,116,141,Final,2026-01-13
+2026-01-13,Trail Blazers,Warriors,97,119,Final,2026-01-13
+2026-01-14,Raptors,Pacers,115,101,Final,2026-01-14
+2026-01-14,Cavaliers,76ers,133,107,Final,2026-01-14
+2026-01-14,Utah Jazz,Bulls,126,128,Final,2026-01-14
+2026-01-14,Nets,Pelicans,113,116,Final,2026-01-14
+2026-01-14,Denver Nuggets,Mavericks,118,109,Final,2026-01-14
+2026-01-14,Knicks,Kings,101,112,Final,2026-01-14
+2026-01-14,Wizards,Clippers,105,119,Final,2026-01-14
+2026-01-15,Grizzlies,Magic,111,118,Final,2026-01-15
+2026-01-15,Suns,Pistons,105,108,Final,2026-01-15
+2026-01-15,Celtics,Heat,119,114,Final,2026-01-15
+2026-01-15,Thunder,Rockets,111,91,Final,2026-01-15
+2026-01-15,Bucks,Spurs,101,119,Final,2026-01-15
+2026-01-15,Utah Jazz,Mavericks,122,144,Final,2026-01-15
+2026-01-15,Knicks,Warriors,113,126,Final,2026-01-15
+2026-01-15,Hawks,Trail Blazers,101,117,Final,2026-01-15
+2026-01-15,Hornets,Lakers,135,117,Final,2026-01-15
+2026-01-16,Bulls,Nets,109,112,Final,2026-01-16
+2026-01-16,Pelicans,Pacers,119,127,Final,2026-01-16
+2026-01-16,Cavaliers,76ers,117,115,Final,2026-01-16
+2026-01-16,Clippers,Raptors,121,117,Final,2026-01-16
+2026-01-16,Timberwolves,Rockets,105,110,Final,2026-01-16
+2026-01-16,Wizards,Kings,115,128,Final,2026-01-16
+2026-01-17,Utah Jazz,Mavericks,120,138,Final,2026-01-17
+2026-01-17,Celtics,Hawks,132,106,Final,2026-01-17
+2026-01-17,Pacers,Pistons,78,121,Final,2026-01-17
+2026-01-17,Suns,Knicks,106,99,Final,2026-01-17
+2026-01-17,Thunder,Heat,120,122,Final,2026-01-17
+2026-01-17,Timberwolves,Spurs,123,126,Final,2026-01-17
+2026-01-17,Hornets,Warriors,116,136,Final,2026-01-17
+2026-01-17,Wizards,Denver Nuggets,115,121,Final,2026-01-17
+2026-01-17,Lakers,Trail Blazers,116,132,Final,2026-01-17
+2026-01-18,Magic,Grizzlies,109,126,Final,2026-01-18
+2026-01-18,Nets,Bulls,102,124,Final,2026-01-18
+2026-01-18,Pelicans,Rockets,110,119,Final,2026-01-18
+2026-01-18,Hornets,Denver Nuggets,110,87,Final,2026-01-18
+2026-01-18,Trail Blazers,Kings,117,110,Final,2026-01-18
+2026-01-18,Raptors,Lakers,93,110,Final,2026-01-18
+2026-01-19,Bucks,Hawks,112,110,Final,2026-01-19
+2026-01-19,Thunder,Cavaliers,136,104,Final,2026-01-19
+2026-01-19,Mavericks,Knicks,114,97,Final,2026-01-19
+2026-01-19,Celtics,Pistons,103,104,Final,2026-01-19
+2026-01-19,Clippers,Wizards,110,106,Final,2026-01-19
+2026-01-19,Pacers,76ers,104,113,Final,2026-01-19
+2026-01-19,Suns,Nets,126,117,Final,2026-01-19
+2026-01-19,Utah Jazz,Spurs,110,123,Final,2026-01-19
+2026-01-19,Heat,Warriors,112,135,Final,2026-01-19
+2026-01-20,Suns,76ers,116,110,Final,2026-01-20
+2026-01-20,Clippers,Bulls,110,138,Final,2026-01-20
+2026-01-20,Spurs,Rockets,106,111,Final,2026-01-20
+2026-01-20,Timberwolves,Utah Jazz,122,127,Final,2026-01-20
+2026-01-20,Lakers,Denver Nuggets,115,107,Final,2026-01-20
+2026-01-20,Raptors,Warriors,145,127,Final,2026-01-20
+2026-01-20,Heat,Kings,130,117,Final,2026-01-20
+2026-01-21,Cavaliers,Hornets,94,87,Final,2026-01-21
+2026-01-21,Pacers,Celtics,104,119,Final,2026-01-21
+2026-01-21,Nets,Knicks,66,120,Final,2026-01-21
+2026-01-21,Hawks,Grizzlies,124,122,Final,2026-01-21
+2026-01-21,Pistons,Pelicans,112,104,Final,2026-01-21
+2026-01-21,Thunder,Bucks,122,102,Final,2026-01-21
+2026-01-21,Raptors,Kings,122,109,Final,2026-01-21
+2026-01-22,Hornets,Magic,124,97,Final,2026-01-22
+2026-01-22,Rockets,76ers,122,128,Final,2026-01-22
+2026-01-22,Denver Nuggets,Wizards,107,97,Final,2026-01-22
+2026-01-22,Warriors,Mavericks,115,123,Final,2026-01-22
+2026-01-22,Bulls,Timberwolves,120,115,Final,2026-01-22
+2026-01-22,Spurs,Utah Jazz,126,109,Final,2026-01-22
+2026-01-22,Lakers,Clippers,104,112,Final,2026-01-22
+2026-01-22,Heat,Trail Blazers,110,127,Final,2026-01-22
+2026-01-23,Rockets,Pistons,111,104,Final,2026-01-23
+2026-01-23,Suns,Hawks,103,110,Final,2026-01-23
+2026-01-23,Celtics,Nets,130,126,Final,2026-01-23
+2026-01-23,Kings,Cavaliers,118,123,Final,2026-01-23
+2026-01-23,Pelicans,Grizzlies,133,127,Final,2026-01-23
+2026-01-23,Denver Nuggets,Bucks,102,100,Final,2026-01-23
+2026-01-23,Pacers,Thunder,117,114,Final,2026-01-23
+2026-01-23,Raptors,Trail Blazers,110,98,Final,2026-01-23
+2026-01-24,Knicks,76ers,112,109,Final,2026-01-24
+2026-01-24,Wizards,Hornets,115,119,Final,2026-01-24
+2026-01-24,Cavaliers,Magic,119,105,Final,2026-01-24
+2026-01-24,Celtics,Bulls,111,114,Final,2026-01-24
+2026-01-24,Lakers,Mavericks,116,110,Final,2026-01-24
+2026-01-24,Heat,Utah Jazz,147,116,Final,2026-01-24
+2026-01-25,Kings,Pistons,116,139,Final,2026-01-25
+2026-01-25,Raptors,Thunder,103,101,Final,2026-01-25
+2026-01-25,Pelicans,Spurs,104,95,Final,2026-01-25
+2026-01-25,Heat,Suns,111,102,Final,2026-01-25
+2026-01-25,Nets,Clippers,89,126,Final,2026-01-25
+2026-01-25,Warriors,Timberwolves,111,85,Final,2026-01-25
+2026-01-26,76ers,Hornets,93,130,Final,2026-01-26
+2026-01-26,Magic,Cavaliers,98,114,Final,2026-01-26
+2026-01-26,Pacers,Hawks,116,132,Final,2026-01-26
+2026-01-26,Trail Blazers,Celtics,94,102,Final,2026-01-26
+2026-01-26,Lakers,Bulls,129,118,Final,2026-01-26
+2026-01-26,Grizzlies,Rockets,99,108,Final,2026-01-26
+2026-01-26,Warriors,Timberwolves,83,108,Final,2026-01-26
+2026-01-27,Trail Blazers,Wizards,111,115,Final,2026-01-27
+2026-01-27,Kings,Knicks,87,103,Final,2026-01-27
+2026-01-27,Bucks,76ers,122,139,Final,2026-01-27
+2026-01-27,Pelicans,Thunder,95,104,Final,2026-01-27
+2026-01-27,Pistons,Denver Nuggets,109,107,Final,2026-01-27
+2026-01-27,Nets,Suns,102,106,Final,2026-01-27
+2026-01-27,Clippers,Utah Jazz,115,103,Final,2026-01-27
+2026-01-28,Lakers,Cavaliers,99,129,Final,2026-01-28
+2026-01-28,Bulls,Pacers,110,113,Final,2026-01-28
+2026-01-28,Hawks,Celtics,117,106,Final,2026-01-28
+2026-01-28,Magic,Heat,133,124,Final,2026-01-28
+2026-01-28,Knicks,Raptors,119,92,Final,2026-01-28
+2026-01-28,Hornets,Grizzlies,112,97,Final,2026-01-28
+2026-01-28,Timberwolves,Mavericks,118,105,Final,2026-01-28
+2026-01-28,Warriors,Utah Jazz,140,124,Final,2026-01-28
+2026-01-28,Spurs,Rockets,111,99,Final,2026-01-28
+2026-01-29,Kings,76ers,111,113,Final,2026-01-29
+2026-01-29,Bucks,Wizards,99,109,Final,2026-01-29
+2026-01-29,Rockets,Hawks,104,86,Final,2026-01-29
+2026-01-29,Hornets,Mavericks,123,121,Final,2026-01-29
+2026-01-29,Nets,Denver Nuggets,103,107,Final,2026-01-29
+2026-01-29,Pistons,Suns,96,114,Final,2026-01-29
+2026-01-29,Thunder,Timberwolves,111,123,Final,2026-01-29
+2026-01-29,Heat,Bulls,116,113,Final,2026-01-29
+2026-01-30,Raptors,Magic,120,130,Final,2026-01-30
+2026-01-30,Lakers,Wizards,142,111,Final,2026-01-30
+2026-01-30,Kings,Celtics,93,112,Final,2026-01-30
+2026-01-30,Trail Blazers,Knicks,97,127,Final,2026-01-30
+2026-01-30,Grizzlies,Pelicans,106,114,Final,2026-01-30
+2026-01-30,Cavaliers,Suns,113,126,Final,2026-01-30
+2026-01-30,Nets,Utah Jazz,109,99,Final,2026-01-30
+2026-01-30,Clippers,Denver Nuggets,109,122,Final,2026-01-30
+2026-01-30,Pistons,Warriors,131,124,Final,2026-01-30
+2026-01-31,Bulls,Heat,125,118,Final,2026-01-31
+2026-01-31,Spurs,Hornets,106,111,Final,2026-01-31
+2026-01-31,Hawks,Pacers,124,129,Final,2026-01-31
+2026-01-31,Pelicans,76ers,114,124,Final,2026-01-31
+2026-01-31,Timberwolves,Grizzlies,131,114,Final,2026-01-31
+2026-01-31,Mavericks,Rockets,107,111,Final,2026-01-31
+2026-02-01,Bucks,Celtics,79,107,Final,2026-02-01
+2026-02-01,Magic,Spurs,103,112,Final,2026-02-01
+2026-02-01,Nets,Pistons,77,130,Final,2026-02-01
+2026-02-01,Bulls,Heat,91,134,Final,2026-02-01
+2026-02-01,Utah Jazz,Raptors,100,107,Final,2026-02-01
+2026-02-01,Kings,Wizards,112,116,Final,2026-02-01
+2026-02-01,Lakers,Knicks,100,112,Final,2026-02-01
+2026-02-01,Clippers,Suns,117,93,Final,2026-02-01
+2026-02-01,Cavaliers,Trail Blazers,130,111,Final,2026-02-01
+2026-02-01,Thunder,Denver Nuggets,121,111,Final,2026-02-01
+2026-02-02,Pelicans,Hornets,95,102,Final,2026-02-02
+2026-02-02,Rockets,Pacers,118,114,Final,2026-02-02
+2026-02-02,Timberwolves,Grizzlies,128,137,Final,2026-02-02
+2026-02-02,76ers,Clippers,128,113,Final,2026-02-02
+2026-02-03,Denver Nuggets,Pistons,121,124,Final,2026-02-03
+2026-02-03,Utah Jazz,Pacers,131,122,Final,2026-02-03
+2026-02-03,Knicks,Wizards,132,101,Final,2026-02-03
+2026-02-03,Lakers,Nets,125,109,Final,2026-02-03
+2026-02-03,Hawks,Heat,127,115,Final,2026-02-03
+2026-02-03,Celtics,Mavericks,110,100,Final,2026-02-03
+2026-02-03,Bulls,Bucks,115,131,Final,2026-02-03
+2026-02-03,Magic,Thunder,92,128,Final,2026-02-03
+2026-02-03,76ers,Warriors,113,94,Final,2026-02-03
+2026-02-03,Suns,Trail Blazers,130,125,Final,2026-02-03
+2026-02-04,Denver Nuggets,Knicks,127,134,Final,2026-02-04
+2026-02-04,Timberwolves,Raptors,128,126,Final,2026-02-04
+2026-02-04,Celtics,Rockets,114,93,Final,2026-02-04
+2026-02-04,Pelicans,Bucks,137,141,Final,2026-02-04
+2026-02-04,Thunder,Spurs,106,116,Final,2026-02-04
+2026-02-04,Grizzlies,Kings,129,125,Final,2026-02-04
+2026-02-04,Cavaliers,Clippers,124,91,Final,2026-02-04
+2026-02-05,Wizards,Pistons,126,117,Final,2026-02-05
+2026-02-05,Nets,Magic,98,118,Final,2026-02-05
+2026-02-05,Utah Jazz,Hawks,119,121,Final,2026-02-05
+2026-02-05,Bulls,Raptors,107,123,Final,2026-02-05
+2026-02-05,Hornets,Rockets,109,99,Final,2026-02-05
+2026-02-05,Spurs,Mavericks,135,123,Final,2026-02-05
+2026-02-05,Warriors,Suns,101,97,Final,2026-02-05
+2026-02-05,76ers,Lakers,115,119,Final,2026-02-05
+2026-02-06,Heat,Celtics,96,98,Final,2026-02-06
+2026-02-06,Knicks,Pistons,80,118,Final,2026-02-06
+2026-02-06,Pacers,Bucks,99,105,Final,2026-02-06
+2026-02-06,Pelicans,Timberwolves,119,115,Final,2026-02-06
+2026-02-06,Grizzlies,Trail Blazers,115,135,Final,2026-02-06
+2026-02-06,Clippers,Kings,114,111,Final,2026-02-06
+2026-02-07,Wizards,Nets,113,127,Final,2026-02-07
+2026-02-07,Rockets,Thunder,112,106,Final,2026-02-07
+2026-02-07,Mavericks,Spurs,125,138,Final,2026-02-07
+2026-02-07,Utah Jazz,Magic,117,120,Final,2026-02-07
+2026-02-07,Hornets,Hawks,126,119,Final,2026-02-07
+2026-02-07,Denver Nuggets,Bulls,136,120,Final,2026-02-07
+2026-02-07,Warriors,Lakers,99,105,Final,2026-02-07
+2026-02-07,76ers,Suns,109,103,Final,2026-02-07
+2026-02-07,Grizzlies,Trail Blazers,115,122,Final,2026-02-07
+2026-02-07,Cavaliers,Kings,132,126,Final,2026-02-07
+2026-02-08,Knicks,Celtics,111,89,Final,2026-02-08
+2026-02-08,Heat,Wizards,132,101,Final,2026-02-08
+2026-02-08,Pacers,Raptors,104,122,Final,2026-02-08
+2026-02-08,Clippers,Timberwolves,115,96,Final,2026-02-08
+2026-02-09,Pistons,Hornets,110,104,Final,2026-02-09
+2026-02-09,Bulls,Nets,115,123,Final,2026-02-09
+2026-02-09,Utah Jazz,Heat,115,111,Final,2026-02-09
+2026-02-09,Bucks,Magic,99,118,Final,2026-02-09
+2026-02-09,Hawks,Timberwolves,116,138,Final,2026-02-09
+2026-02-09,Kings,Pelicans,94,120,Final,2026-02-09
+2026-02-09,Cavaliers,Denver Nuggets,119,117,Final,2026-02-09
+2026-02-09,Grizzlies,Warriors,113,114,Final,2026-02-09
+2026-02-09,Thunder,Lakers,119,110,Final,2026-02-09
+2026-02-09,76ers,Trail Blazers,118,135,Final,2026-02-09
+2026-02-10,Pacers,Knicks,137,134,Final,2026-02-10
+2026-02-10,Clippers,Rockets,95,102,Final,2026-02-10
+2026-02-10,Mavericks,Suns,111,120,Final,2026-02-10
+2026-02-10,Spurs,Lakers,136,108,Final,2026-02-10
+2026-02-11,Hawks,Hornets,107,110,Final,2026-02-11
+2026-02-11,Wizards,Cavaliers,113,138,Final,2026-02-11
+2026-02-11,Bucks,Magic,116,108,Final,2026-02-11
+2026-02-11,Bulls,Celtics,105,124,Final,2026-02-11
+2026-02-11,Pacers,Nets,115,110,Final,2026-02-11
+2026-02-11,Knicks,76ers,138,89,Final,2026-02-11
+2026-02-11,Pistons,Raptors,113,95,Final,2026-02-11
+2026-02-11,Clippers,Rockets,105,102,Final,2026-02-11
+2026-02-11,Trail Blazers,Timberwolves,109,133,Final,2026-02-11
+2026-02-11,Heat,Pelicans,123,111,Final,2026-02-11
+2026-02-11,Thunder,Suns,136,109,Final,2026-02-11
+2026-02-11,Kings,Utah Jazz,93,121,Final,2026-02-11
+2026-02-11,Grizzlies,Denver Nuggets,116,122,Final,2026-02-11
+2026-02-11,Spurs,Warriors,126,113,Final,2026-02-11
+2026-02-12,Bucks,Thunder,110,93,Final,2026-02-12
+2026-02-12,Trail Blazers,Utah Jazz,135,119,Final,2026-02-12
+2026-02-12,Mavericks,Lakers,104,124,Final,2026-02-12
+2026-02-19,Rockets,Hornets,105,101,Final,2026-02-19
+2026-02-19,Nets,Cavaliers,84,112,Final,2026-02-19
+2026-02-19,Hawks,76ers,117,107,Final,2026-02-19
+2026-02-19,Pacers,Wizards,105,112,Final,2026-02-19
+2026-02-19,Pistons,Knicks,126,111,Final,2026-02-19
+2026-02-19,Raptors,Bulls,110,101,Final,2026-02-19
+2026-02-19,Suns,Spurs,94,121,Final,2026-02-19
+2026-02-19,Celtics,Warriors,121,110,Final,2026-02-19
+2026-02-19,Magic,Kings,131,94,Final,2026-02-19
+2026-02-19,Denver Nuggets,Clippers,114,115,Final,2026-02-19
+2026-02-20,Cavaliers,Hornets,118,113,Final,2026-02-20
+2026-02-20,Pacers,Wizards,118,131,Final,2026-02-20
+2026-02-20,Utah Jazz,Grizzlies,114,123,Final,2026-02-20
+2026-02-20,Heat,Hawks,128,97,Final,2026-02-20
+2026-02-20,Mavericks,Timberwolves,111,122,Final,2026-02-20
+2026-02-20,Bucks,Pelicans,139,118,Final,2026-02-20
+2026-02-20,Nets,Thunder,86,105,Final,2026-02-20
+2026-02-20,Clippers,Lakers,122,125,Final,2026-02-20
+2026-02-20,Denver Nuggets,Trail Blazers,157,103,Final,2026-02-20
+2026-02-21,Magic,Suns,110,113,Final,2026-02-21
+2026-02-21,76ers,Pelicans,111,126,Final,2026-02-21
+2026-02-21,Grizzlies,Heat,120,136,Final,2026-02-21
+2026-02-21,Pistons,Bulls,126,110,Final,2026-02-21
+2026-02-21,Kings,Spurs,122,139,Final,2026-02-21
+2026-02-21,Rockets,Knicks,106,108,Final,2026-02-21
+2026-02-22,Cavaliers,Thunder,113,121,Final,2026-02-22
+2026-02-22,Nets,Hawks,104,115,Final,2026-02-22
+2026-02-22,Raptors,Bucks,122,94,Final,2026-02-22
+2026-02-22,Denver Nuggets,Warriors,117,128,Final,2026-02-22
+2026-02-22,Mavericks,Pacers,134,130,Final,2026-02-22
+2026-02-22,Hornets,Wizards,129,112,Final,2026-02-22
+2026-02-22,Celtics,Lakers,111,89,Final,2026-02-22
+2026-02-22,76ers,Timberwolves,135,108,Final,2026-02-22
+2026-02-22,Knicks,Bulls,105,99,Final,2026-02-22
+2026-02-22,Trail Blazers,Suns,92,77,Final,2026-02-22
+2026-02-22,Magic,Clippers,111,109,Final,2026-02-22
+2026-02-23,Spurs,Pistons,114,103,Final,2026-02-23
+2026-02-23,Kings,Grizzlies,123,114,Final,2026-02-23
+2026-02-23,Utah Jazz,Rockets,105,125,Final,2026-02-23
+2026-02-24,76ers,Pacers,135,114,Final,2026-02-24
+2026-02-24,Wizards,Hawks,98,119,Final,2026-02-24
+2026-02-24,Mavericks,Nets,123,114,Final,2026-02-24
+2026-02-24,Thunder,Raptors,116,107,Final,2026-02-24
+2026-02-24,Knicks,Cavaliers,94,109,Final,2026-02-24
+2026-02-24,Hornets,Bulls,131,99,Final,2026-02-24
+2026-02-24,Heat,Bucks,117,128,Final,2026-02-24
+2026-02-24,Warriors,Pelicans,109,113,Final,2026-02-24
+2026-02-24,Celtics,Suns,97,81,Final,2026-02-24
+2026-02-24,Magic,Lakers,110,109,Final,2026-02-24
+2026-02-24,Timberwolves,Trail Blazers,124,121,Final,2026-02-24
+2026-02-25,Thunder,Pistons,116,124,Final,2026-02-25
+2026-02-25,Spurs,Raptors,110,107,Final,2026-02-25
+2026-02-25,Warriors,Grizzlies,133,112,Final,2026-02-25
+2026-02-25,Kings,Rockets,97,128,Final,2026-02-25
+2026-02-25,Cavaliers,Bucks,116,118,Final,2026-02-25
+2026-02-25,Celtics,Denver Nuggets,84,103,Final,2026-02-25
+2026-02-26,Hornets,Pacers,133,109,Final,2026-02-26
+2026-02-26,Heat,76ers,117,124,Final,2026-02-26
+2026-02-26,Wizards,Hawks,96,126,Final,2026-02-26
+2026-02-26,Spurs,Nets,126,110,Final,2026-02-26
+2026-02-26,Rockets,Magic,113,108,Final,2026-02-26
+2026-02-26,Trail Blazers,Bulls,121,112,Final,2026-02-26
+2026-02-26,Kings,Mavericks,130,121,Final,2026-02-26
+2026-02-26,Lakers,Suns,110,113,Final,2026-02-26
+2026-02-26,Pelicans,Utah Jazz,129,118,Final,2026-02-26
+2026-02-26,Timberwolves,Clippers,94,88,Final,2026-02-26
+2026-02-27,Cavaliers,Pistons,119,122,Final,2026-02-27
+2026-02-27,Nets,Celtics,111,148,Final,2026-02-27
+2026-02-27,Knicks,Bucks,127,98,Final,2026-02-27
+2026-02-27,Grizzlies,Mavericks,124,105,Final,2026-02-27
+2026-02-27,Denver Nuggets,Thunder,121,127,Final,2026-02-27
+2026-02-28,Trail Blazers,Hornets,93,109,Final,2026-02-28
+2026-02-28,Rockets,Heat,105,115,Final,2026-02-28
+2026-02-28,Raptors,Wizards,134,125,Final,2026-02-28
+2026-02-28,Lakers,Warriors,129,101,Final,2026-02-28
+2026-02-28,Pelicans,Utah Jazz,115,105,Final,2026-02-28
+2026-03-01,Spurs,Knicks,89,114,Final,2026-03-01
+2026-03-01,Cavaliers,Nets,106,102,Final,2026-03-01
+2026-03-01,Bucks,Bulls,97,120,Final,2026-03-01
+2026-03-01,Timberwolves,Denver Nuggets,117,108,Final,2026-03-01
+2026-03-01,Grizzlies,Pacers,125,106,Final,2026-03-01
+2026-03-01,Trail Blazers,Hawks,101,135,Final,2026-03-01
+2026-03-01,76ers,Celtics,98,114,Final,2026-03-01
+2026-03-01,Pistons,Magic,106,92,Final,2026-03-01
+2026-03-01,Thunder,Mavericks,100,87,Final,2026-03-01
+2026-03-01,Pelicans,Clippers,117,137,Final,2026-03-01
+2026-03-01,Kings,Lakers,104,128,Final,2026-03-01
+2026-03-02,Rockets,Wizards,123,118,Final,2026-03-02
+2026-03-02,Celtics,Bucks,108,81,Final,2026-03-02
+2026-03-02,Denver Nuggets,Utah Jazz,128,125,Final,2026-03-02
+2026-03-02,Clippers,Warriors,114,101,Final,2026-03-02
+2026-03-03,Mavericks,Hornets,90,117,Final,2026-03-03
+2026-03-03,Pistons,Cavaliers,109,113,Final,2026-03-03
+2026-03-03,Wizards,Magic,109,126,Final,2026-03-03
+2026-03-03,Nets,Heat,98,124,Final,2026-03-03
+2026-03-03,Knicks,Raptors,111,95,Final,2026-03-03
+2026-03-03,Spurs,76ers,131,91,Final,2026-03-03
+2026-03-03,Thunder,Bulls,116,108,Final,2026-03-03
+2026-03-03,Grizzlies,Timberwolves,110,117,Final,2026-03-03
+2026-03-03,Pelicans,Lakers,101,110,Final,2026-03-03
+2026-03-03,Suns,Kings,114,103,Final,2026-03-03
+2026-03-04,Thunder,Knicks,103,100,Final,2026-03-04
+2026-03-04,Hornets,Celtics,118,89,Final,2026-03-04
+2026-03-04,Utah Jazz,76ers,102,106,Final,2026-03-04
+2026-03-04,Trail Blazers,Grizzlies,122,114,Final,2026-03-04
+2026-03-04,Hawks,Bucks,131,113,Final,2026-03-04
+2026-03-04,Pacers,Clippers,107,130,Final,2026-03-04
+2026-03-05,Mavericks,Magic,114,115,Final,2026-03-05
+2026-03-05,Utah Jazz,Wizards,122,112,Final,2026-03-05
+2026-03-05,Nets,Heat,110,126,Final,2026-03-05
+2026-03-05,Warriors,Rockets,115,113,Final,2026-03-05
+2026-03-05,Raptors,Timberwolves,107,115,Final,2026-03-05
+2026-03-05,Pistons,Spurs,106,121,Final,2026-03-05
+2026-03-05,Bulls,Suns,105,103,Final,2026-03-05
+2026-03-05,Lakers,Denver Nuggets,113,120,Final,2026-03-05
+2026-03-05,Pelicans,Kings,133,123,Final,2026-03-05

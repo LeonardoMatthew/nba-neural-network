@@ -1,0 +1,33 @@
+# Data (large files)
+data/raw/*.csv
+data/processed/*.csv
+data/checkpoints/*.pth
+data/checkpoints/*.pt
+data/checkpoints/*.pkl
+data/checkpoints/*.json
+
+# Python
+__pycache__/
+.pytest_cache/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.eggs/
+*.egg-info/
+*.egg
+
+# Virtual / Conda
+.env
+.venv
+venv/
+env/
+CS-ENV/
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+*.ipynb_checkpoints/
+*.pyc
+.venv/

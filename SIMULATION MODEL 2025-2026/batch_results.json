@@ -1,0 +1,272 @@
+[
+  {
+    "window": "2025-10-21 to 2025-10-23",
+    "correct": 8,
+    "total": 16,
+    "accuracy": 0.5
+  },
+  {
+    "window": "2025-10-24 to 2025-10-26",
+    "correct": 18,
+    "total": 26,
+    "accuracy": 0.6923076923076923
+  },
+  {
+    "window": "2025-10-27 to 2025-10-29",
+    "correct": 20,
+    "total": 26,
+    "accuracy": 0.7692307692307693
+  },
+  {
+    "window": "2025-10-30 to 2025-11-01",
+    "correct": 12,
+    "total": 18,
+    "accuracy": 0.6666666666666666
+  },
+  {
+    "window": "2025-11-02 to 2025-11-04",
+    "correct": 16,
+    "total": 23,
+    "accuracy": 0.6956521739130435
+  },
+  {
+    "window": "2025-11-05 to 2025-11-07",
+    "correct": 15,
+    "total": 23,
+    "accuracy": 0.6521739130434783
+  },
+  {
+    "window": "2025-11-08 to 2025-11-10",
+    "correct": 15,
+    "total": 24,
+    "accuracy": 0.625
+  },
+  {
+    "window": "2025-11-11 to 2025-11-13",
+    "correct": 16,
+    "total": 21,
+    "accuracy": 0.7619047619047619
+  },
+  {
+    "window": "2025-11-14 to 2025-11-16",
+    "correct": 19,
+    "total": 22,
+    "accuracy": 0.8636363636363636
+  },
+  {
+    "window": "2025-11-17 to 2025-11-19",
+    "correct": 14,
+    "total": 23,
+    "accuracy": 0.6086956521739131
+  },
+  {
+    "window": "2025-11-20 to 2025-11-22",
+    "correct": 10,
+    "total": 20,
+    "accuracy": 0.5
+  },
+  {
+    "window": "2025-11-23 to 2025-11-25",
+    "correct": 16,
+    "total": 21,
+    "accuracy": 0.7619047619047619
+  },
+  {
+    "window": "2025-11-26 to 2025-11-28",
+    "correct": 13,
+    "total": 20,
+    "accuracy": 0.65
+  },
+  {
+    "window": "2025-11-29 to 2025-12-01",
+    "correct": 15,
+    "total": 25,
+    "accuracy": 0.6
+  },
+  {
+    "window": "2025-12-02 to 2025-12-04",
+    "correct": 13,
+    "total": 20,
+    "accuracy": 0.65
+  },
+  {
+    "window": "2025-12-05 to 2025-12-07",
+    "correct": 20,
+    "total": 26,
+    "accuracy": 0.7692307692307693
+  },
+  {
+    "window": "2025-12-08 to 2025-12-10",
+    "correct": 5,
+    "total": 7,
+    "accuracy": 0.7142857142857143
+  },
+  {
+    "window": "2025-12-11 to 2025-12-13",
+    "correct": 8,
+    "total": 13,
+    "accuracy": 0.6153846153846154
+  },
+  {
+    "window": "2025-12-14 to 2025-12-16",
+    "correct": 6,
+    "total": 14,
+    "accuracy": 0.42857142857142855
+  },
+  {
+    "window": "2025-12-17 to 2025-12-19",
+    "correct": 10,
+    "total": 19,
+    "accuracy": 0.5263157894736842
+  },
+  {
+    "window": "2025-12-20 to 2025-12-22",
+    "correct": 15,
+    "total": 23,
+    "accuracy": 0.6521739130434783
+  },
+  {
+    "window": "2025-12-23 to 2025-12-25",
+    "correct": 10,
+    "total": 19,
+    "accuracy": 0.5263157894736842
+  },
+  {
+    "window": "2025-12-26 to 2025-12-28",
+    "correct": 10,
+    "total": 24,
+    "accuracy": 0.4166666666666667
+  },
+  {
+    "window": "2025-12-29 to 2025-12-31",
+    "correct": 17,
+    "total": 24,
+    "accuracy": 0.7083333333333334
+  },
+  {
+    "window": "2026-01-01 to 2026-01-03",
+    "correct": 15,
+    "total": 23,
+    "accuracy": 0.6521739130434783
+  },
+  {
+    "window": "2026-01-04 to 2026-01-06",
+    "correct": 16,
+    "total": 22,
+    "accuracy": 0.7272727272727273
+  },
+  {
+    "window": "2026-01-07 to 2026-01-09",
+    "correct": 15,
+    "total": 25,
+    "accuracy": 0.6
+  },
+  {
+    "window": "2026-01-10 to 2026-01-12",
+    "correct": 11,
+    "total": 22,
+    "accuracy": 0.5
+  },
+  {
+    "window": "2026-01-13 to 2026-01-15",
+    "correct": 19,
+    "total": 23,
+    "accuracy": 0.8260869565217391
+  },
+  {
+    "window": "2026-01-16 to 2026-01-18",
+    "correct": 13,
+    "total": 21,
+    "accuracy": 0.6190476190476191
+  },
+  {
+    "window": "2026-01-19 to 2026-01-21",
+    "correct": 17,
+    "total": 23,
+    "accuracy": 0.7391304347826086
+  },
+  {
+    "window": "2026-01-22 to 2026-01-24",
+    "correct": 11,
+    "total": 22,
+    "accuracy": 0.5
+  },
+  {
+    "window": "2026-01-25 to 2026-01-27",
+    "correct": 12,
+    "total": 20,
+    "accuracy": 0.6
+  },
+  {
+    "window": "2026-01-28 to 2026-01-30",
+    "correct": 12,
+    "total": 26,
+    "accuracy": 0.46153846153846156
+  },
+  {
+    "window": "2026-01-31 to 2026-02-02",
+    "correct": 13,
+    "total": 20,
+    "accuracy": 0.65
+  },
+  {
+    "window": "2026-02-03 to 2026-02-05",
+    "correct": 15,
+    "total": 25,
+    "accuracy": 0.6
+  },
+  {
+    "window": "2026-02-06 to 2026-02-08",
+    "correct": 13,
+    "total": 20,
+    "accuracy": 0.65
+  },
+  {
+    "window": "2026-02-09 to 2026-02-11",
+    "correct": 22,
+    "total": 28,
+    "accuracy": 0.7857142857142857
+  },
+  {
+    "window": "2026-02-12 to 2026-02-14",
+    "correct": 2,
+    "total": 3,
+    "accuracy": 0.6666666666666666
+  },
+  {
+    "window": "2026-02-15 to 2026-02-17",
+    "correct": 0,
+    "total": 0,
+    "accuracy": null
+  },
+  {
+    "window": "2026-02-18 to 2026-02-20",
+    "correct": 14,
+    "total": 19,
+    "accuracy": 0.7368421052631579
+  },
+  {
+    "window": "2026-02-21 to 2026-02-23",
+    "correct": 10,
+    "total": 20,
+    "accuracy": 0.5
+  },
+  {
+    "window": "2026-02-24 to 2026-02-26",
+    "correct": 18,
+    "total": 27,
+    "accuracy": 0.6666666666666666
+  },
+  {
+    "window": "2026-02-27 to 2026-03-01",
+    "correct": 15,
+    "total": 21,
+    "accuracy": 0.7142857142857143
+  },
+  {
+    "window": "2026-03-02 to 2026-03-04",
+    "correct": 16,
+    "total": 20,
+    "accuracy": 0.8
+  }
+]

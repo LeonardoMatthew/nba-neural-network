@@ -1,0 +1,17 @@
+---
+description: 2025-26 simulation must not affect the real/live model; simulation is fully isolated
+alwaysApply: true
+---
+
+# SIMULATION 2025-26: Isolated from Real Model
+
+- **Principle:** The `--simulate-2025-26` (and `--simulate-2025-26 --walkforward`) simulation must **never** modify the real/live model or any files in `data/checkpoints/`.
+- **Real model location:** `data/checkpoints/` (model_latest.pth, model_v0.pth, scaler.pkl, ensemble submodels, etc.) — used by Phase 1, Phase 2 cycle, and live prediction.
+- **Simulation-only location:** `SIMULATION MODEL 2025-2026/` — all simulation outputs, including any model state updated during walk-forward, must be written here only.
+
+## Rules
+
+1. **Read-only from checkpoints:** The simulation may **copy** or **read** from `data/checkpoints/` at the start (to get the initial model). It must **never write** to `data/checkpoints/` during the simulation run.
+2. **All writes go to simulation folder:** Fine-tuning, retraining, or any model updates during walk-forward must save to `SIMULATION MODEL 2025-2026/` (or a subdirectory like `checkpoints/` within it). Never overwrite `model_latest.pth`, `model_v0.pth`, `scaler.pkl`, or ensemble files in `data/checkpoints/`.
+3. **Separate checkpoint context:** When running the simulation, use a temporary or simulation-specific checkpoint path for in-memory model state. After each fine-tune step, save only to the simulation output folder.
+4. **No side effects on live:** Running `python main.py --simulate-2025-26 --walkforward` must leave `data/checkpoints/` exactly as it was before the run. The live model used for "START" / `--cycle` must be unchanged.

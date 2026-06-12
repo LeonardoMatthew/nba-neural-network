@@ -1,0 +1,11 @@
+---
+description: Use only CS-ENV; install only if not already in CS-ENV
+alwaysApply: true
+---
+
+# Environment Rule: CS-ENV Only
+
+- **Single environment:** This project uses exactly one Conda environment: **CS-ENV**. All code, scripts, and tooling must assume CS-ENV is active.
+- **Install only when missing:** Install a package (via `pip install` or `conda install`) **only if** it is not already installed in CS-ENV. If a package is already available in CS-ENV, do not install it again.
+- **Do not install duplicates:** Do not suggest or run installs for packages that have already been downloaded or installed in CS-ENV.
+- When suggesting commands, use `conda activate CS-ENV` (or assume it is already active) and run Python/tools from that environment only.

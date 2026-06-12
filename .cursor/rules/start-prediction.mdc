@@ -1,0 +1,11 @@
+---
+description: When user says START, run the prediction (Phase 2 cycle)
+alwaysApply: true
+---
+
+# START: Run prediction
+
+- **When the user explicitly says "START" (or equivalent):** They mean to **start the prediction** — run the prediction flow.
+- **Action:** Run the Phase 2 cycle so the model evaluates last predictions (if any), optionally retrains on new results, fetches the next 3 days schedule (fallback to 2 or 1 if empty), predicts, and writes the report to TRAINING RESULT. Execute: `python main.py --cycle` (uses today as the first day; default is China mode). Use `--inter` for international mode (NBA API).
+- **Optional:** If the user specifies a start date (e.g. "START from Feb 8" or "START 2026-02-08"), run `python main.py --cycle --from-date 2026-02-08` so the prediction window begins on that date.
+- Do not run Phase 0 or Phase 1 unless the user explicitly asks for them; "START" means prediction (Phase 2 cycle) only.

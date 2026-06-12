@@ -1,0 +1,11 @@
+---
+description: Do not re-run Phase 0 unless the user explicitly asks for it
+alwaysApply: true
+---
+
+# Phase 0: No Re-run Unless Explicit
+
+- **Phase 0 is done:** Historical game data already exists in `data/raw/` (e.g. `games_2023-24.csv`, `games_2024-25.csv`, `games_2025-26.csv`). Do **not** run Phase 0 again.
+- **Do not run:** `python main.py --init` or `python main.py --phase0` unless the user **explicitly** says to run Phase 0, re-ingest, or fetch data again. Running Phase 0 overwrites the raw CSVs (and can replace real data with sample data if the API fails).
+- **Use instead:** For training, retraining, or simulation, run only `python main.py --phase1` (train on existing `data/raw/`) and/or `python main.py --simulate`. Do not run `--init` for verification or "full setup" when the user already has raw data.
+- **Exception:** Only run Phase 0 (or `--init`) when the user clearly asks for it (e.g. "run Phase 0", "re-ingest", "fetch data again", "run --init").
